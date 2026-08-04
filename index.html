@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>
+Watoto Church Lubowa | Registration Portal
+</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<header class="hero">
+
+<div class="hero-content">
+
+<!-- Replace with Watoto logo if available -->
+<img src="assets/logo.png" class="logo" alt="Watoto Church Logo">
+
+
+<h1>
+Watoto Church Lubowa
+</h1>
+
+
+<h2>
+Registration Portal
+</h2>
+
+
+<p>
+Welcome. Choose a registration category below
+and take your next step with us.
+</p>
+
+
+<button class="primary-btn" onclick="showCategories()">
+Get Started
+</button>
+
+
+</div>
+
+</header>
+
+
+
+<main class="container">
+
+
+<!-- Main Categories -->
+
+<section id="categories">
+
+
+<div class="title">
+
+<h2>
+What would you like to register for?
+</h2>
+
+<p>
+Select a category to continue.
+</p>
+
+</div>
+
+
+<div class="cards" id="categoryCards">
+
+</div>
+
+
+</section>
+
+
+
+
+<!-- Sub Categories -->
+
+
+<section id="options" class="hidden">
+
+
+<button class="back-btn" onclick="showCategories()">
+← Back
+</button>
+
+
+
+<div class="title">
+
+<h2 id="optionTitle">
+</h2>
+
+
+<p>
+Choose an option below.
+</p>
+
+
+</div>
+
+
+
+<div class="cards" id="optionCards">
+
+</div>
+
+
+
+</section>
+
+
+
+</main>
+
+
+
+<footer>
+
+<p>
+<strong>
+Watoto Church Lubowa
+</strong>
+</p>
+
+
+<p>
+Celebrating Christ. | Caring for community. 
+</p>
+
+
+<p>
+© <span id="year"></span> All Rights Reserved.
+</p>
+
+
+</footer>
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
