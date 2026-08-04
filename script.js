@@ -52,7 +52,7 @@ const registrations = {
                 "Explore Scripture and grow in understanding God's Word.",
 
                 form:
-                "https://forms.google.com/YOUR_WORD_FORM"
+                "https://docs.google.com/forms/d/e/1FAIpQLSfqyrpcfYhjdeH-maA8B9Q6QdJ7pnJjB_a_qTTstv2cGGx1nw/viewform?usp=dialog"
 
             },
 
@@ -66,7 +66,7 @@ const registrations = {
                 "Develop a stronger and consistent prayer life.",
 
                 form:
-                "https://forms.google.com/YOUR_PRAYER_FORM"
+                "https://docs.google.com/forms/d/e/1FAIpQLSfzCVB9jMjCr2QBJ0NeACtm85dsp7uDZuWEvSClekDEbfFn2g/viewform?usp=dialog"
 
             },
 
@@ -88,13 +88,13 @@ const registrations = {
             {
 
                 title:
-                "Adventure in Service",
+                "Biblical Manhood",
 
                 description:
-                "Discover your gifts and serve God's purpose.",
+                "Discover your calling as a man and God's purpose for your life.",
 
                 form:
-                "https://forms.google.com/YOUR_SERVICE_FORM"
+                "https://docs.google.com/forms/d/e/1FAIpQLSddFA0f7kzEigy8yfuvNfd6EApsS9cbQsxPdznzhTSF7ahKyA/viewform?usp=dialog"
 
             },
 

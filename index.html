@@ -1,156 +1,134 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<head>
+    <head>
 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>
-Watoto Church Lubowa | Registration Portal
-</title>
+        <title>Watoto Church Lubowa | Registration Portal</title>
 
-<link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="style.css">
 
-</head>
+    </head>
 
 
-<body>
+    <body>
 
 
-<header class="hero">
+        <header class="hero">
 
-<div class="hero-content">
+            <div class="hero-content">
 
-<!-- Replace with Watoto logo if available -->
-<img src="assets/logo.png" class="logo" alt="Watoto Church Logo">
+                <!-- Replace with Watoto logo if available -->
+                <img src="assets/logo.png" class="logo" alt="Watoto Church Logo">
 
 
-<h1>
-Watoto Church Lubowa
-</h1>
+                <h1>Watoto Church Lubowa</h1>
 
 
-<h2>
-Registration Portal
-</h2>
+                <h2>Registration Portal</h2>
 
 
-<p>
-Welcome. Choose a registration category below
-and take your next step with us.
-</p>
+                <p>
+                    Welcome. Choose a registration category below and take your next step with us.
+                </p>
 
 
-<button class="primary-btn" onclick="showCategories()">
-Get Started
-</button>
+                <button class="primary-btn" onclick="showCategories()">Get Started</button>
 
 
-</div>
+            </div>
 
-</header>
+        </header>
 
 
 
-<main class="container">
+        <main class="container">
 
 
-<!-- Main Categories -->
+            <!-- Main Categories -->
 
-<section id="categories">
+            <section id="categories">
 
 
-<div class="title">
+                <div class="title">
 
-<h2>
-What would you like to register for?
-</h2>
+                <h2>What would you like to register for?</h2>
 
-<p>
-Select a category to continue.
-</p>
+                <p>Select a category to continue.</p>
 
-</div>
+                </div>
 
 
-<div class="cards" id="categoryCards">
+                <div class="cards" id="categoryCards">
 
-</div>
+                </div>
 
 
-</section>
+            </section>
 
 
 
 
-<!-- Sub Categories -->
+            <!-- Sub Categories -->
 
 
-<section id="options" class="hidden">
+            <section id="options" class="hidden">
 
+                <button class="back-btn" onclick="showCategories()">← Back </button>
 
-<button class="back-btn" onclick="showCategories()">
-← Back
-</button>
+                <div class="title">
 
+                    <h2 id="optionTitle"></h2>
 
+                    <p>Choose an option below.</p>
 
-<div class="title">
 
-<h2 id="optionTitle">
-</h2>
+                </div>
 
 
-<p>
-Choose an option below.
-</p>
 
+                <div class="cards" id="optionCards">
 
-</div>
+                </div>
 
 
 
-<div class="cards" id="optionCards">
+            </section>
 
-</div>
 
 
+        </main>
 
-</section>
 
 
+        <footer>
 
-</main>
+            <p>
+            <strong>
+            Watoto Church Lubowa
+            </strong>
+            </p>
 
 
+            <p>
+            Celebrating Christ. | Caring for community. 
+            </p>
 
-<footer>
 
-<p>
-<strong>
-Watoto Church Lubowa
-</strong>
-</p>
+            <p>
+            © <span id="year"></span> All Rights Reserved.
+            </p>
 
 
-<p>
-Celebrating Christ. | Caring for community. 
-</p>
+        </footer>
 
 
-<p>
-© <span id="year"></span> All Rights Reserved.
-</p>
 
+        <script src="script.js"></script>
 
-</footer>
 
-
-
-<script src="script.js"></script>
-
-
-</body>
+    </body>
 
 </html>
