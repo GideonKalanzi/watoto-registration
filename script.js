@@ -135,7 +135,7 @@ const registrations = {
                 "Register your child for baby dedication.",
 
                 form:
-                "https://forms.google.com/YOUR_BABY_FORM"
+                "https://docs.google.com/forms/d/e/1FAIpQLScuGgloHAg4P5d-Uu1vZ0fBFY9GsWf9WoS-zucGDn96E8dUUg/viewform?usp=publish-editor"
 
             },
 
